@@ -30,7 +30,7 @@ Note that the `napari-hippo` plugin depends on the [`hylite`](https://github.com
 
 </details>
 
-### Example dataset
+### Load some data
 
 Once installed, the `Hippo` menu should appear in the Plugins dropdown. The *Hippo HSI* dataset should also appear in the sample datasets list.
 
@@ -40,11 +40,11 @@ The GUI toolboxes that form `napari-hippo` are accessible through the *Plugins* 
 
 ![Hippo menu](https://raw.githubusercontent.com/wiki/samthiele/napari-hippo/img/hippo_menu.png)
 
-A small hyperspectral test dataset can also be loaded using *File*->*Open Sample*->*Hippo HSI*
+A small hyperspectral test dataset can also be loaded using *File*->*Open Sample*->*Hippo HSI*. This is a VNIR-SWIR hyperspectral scan of a small (~1x3 cm) geological thick section, and contains a variety of spectrally active minerals (clays, chlorite, etc.).
 
 ![File open menu](https://raw.githubusercontent.com/wiki/samthiele/napari-hippo/img/test_data.png)
 
-This will open a hyperspectral data cube. As with other 3-D image data, you can use the slider at the bottom of the napari window to view different hyperspectral bands (note the band wavelength written in the lower-right of the screen), and use the *layer controls* panel to adjust the (single-band) visualisation. 
+After opening this, a hyperspectral data cube should appear in the *layers list*. As with other 3-D image data, you can use the slider at the bottom of the napari window to view different hyperspectral bands (note the band wavelength written in the lower-right of the screen), and use the *layer controls* panel to adjust the (single-band) visualisation. 
 
 ![Hippo basic window](https://raw.githubusercontent.com/wiki/samthiele/napari-hippo/img/basics.png)
 
