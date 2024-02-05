@@ -10,23 +10,35 @@ This wiki is organised as follows:
 - [Tutorial 4](https://github.com/samthiele/napari-hippo/wiki/Tutorials) - masking data and adding geometric annotations.
 - [Tutorial 5](https://github.com/samthiele/napari-hippo/wiki/Tutorials) - coregistration transforms and affines.
 
-# Installation and first steps
+# First steps
+
+### Installation
+
+`napari-hippo`, like `napari`, can be installed via `pip`.
+
+<details>
 
 To install `napari-hippo`, please first install `napari` as described [here](https://napari.org/stable/tutorials/fundamentals/installation).
 
-Once `napari` is installed and running, you can install `napari-hippo` directly from pip:
+Once `napari` is installed and running, you can install `napari-hippo` directly from `pip`:
 
 `pip install napari-hippo`
 
 Alternatively, the plugin can be installed directly through the `napari` gui using *Plugins*->*Install/Uninstall Plugins* and searching for `napari-hippo`.
 
-### First Steps: Opening some data
+Note that the `napari-hippo` plugin depends on the [`hylite`](https://github.com/hifexplo/hylite) package. This is listed as a dependency so should be installed automatically (but could potentially cause issues on some systems).
 
-Once installed, the `Hippo` menu should appear in the Plugins dropdown as follows:
+</details>
+
+### Example dataset
+
+Once installed, the `Hippo` menu should appear in the Plugins dropdown. The *Hippo HSI* dataset should also appear in the sample datasets list.
+
+<details>
+
+The GUI toolboxes that form `napari-hippo` are accessible through the *Plugins* menu. Open some of these (one at a time) to check everything is working. 
 
 ![Hippo menu](https://raw.githubusercontent.com/wiki/samthiele/napari-hippo/img/hippo_menu.png)
-
-Open some of these (one at a time) to check everything is working. 
 
 A small hyperspectral test dataset can also be loaded using *File*->*Open Sample*->*Hippo HSI*
 
@@ -40,12 +52,17 @@ This will open a hyperspectral data cube. As with other 3-D image data, you can 
 
 ![File open menu](https://raw.githubusercontent.com/wiki/samthiele/napari-hippo/img/file_open_menu.png)
 
-### First Steps: Make a false colour image
+</details>
 
+### Make a false colour image
+
+The *Hippo*->*Hylite* toolbox can then be used to quickly make a false-colour RGB visualisation of a hyperspectral data cube.
+
+<details>
 As a final quick step to check `napari-hippo` is installed correctly, open the *hylite* toolbox using *Plugins*->*Hippo*->*Hylite*. We can then use the *Psuedocolour Visualisation* tool to create a `Slice` of the data cube we've loaded containing only 3-bands, which is viewed as an RGB false-colour composite. Select your bands and click *Update* to add the slice object to the *layer list*.
 
 ![Hippo false colour images](https://raw.githubusercontent.com/wiki/samthiele/napari-hippo/img/rgb_preview.png)
 
-
+</details>
 
 
