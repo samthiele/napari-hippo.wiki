@@ -22,7 +22,7 @@ To install `napari-hippo`, please first install `napari` as described [here](htt
 
 Once `napari` is installed and running, you can install `napari-hippo` directly from `pip`:
 
-`pip install napari-hippo`
+    pip install napari-hippo
 
 Alternatively, the plugin can be installed directly through the `napari` gui using *Plugins*->*Install/Uninstall Plugins* and searching for `napari-hippo`.
 
