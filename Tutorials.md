@@ -1,3 +1,1 @@
-Welcome to the napari-hippo wiki!
-
-This is designed as a resource to describe how to use the napari-hippo plugin.
+We're working on it! Hopefully these won't take tooooo long.
