@@ -59,6 +59,7 @@ After opening this, a hyperspectral data cube should appear in the *layers list*
 The *Hippo*->*Hylite* toolbox can then be used to quickly make a false-colour RGB visualisation of a hyperspectral data cube.
 
 <details>
+
 As a final quick step to check `napari-hippo` is installed correctly, open the *hylite* toolbox using *Plugins*->*Hippo*->*Hylite*. We can then use the *Psuedocolour Visualisation* tool to create a `Slice` of the data cube we've loaded containing only 3-bands, which is viewed as an RGB false-colour composite. Select your bands and click *Update* to add the slice object to the *layer list*.
 
 ![Hippo false colour images](https://raw.githubusercontent.com/wiki/samthiele/napari-hippo/img/rgb_preview.png)
