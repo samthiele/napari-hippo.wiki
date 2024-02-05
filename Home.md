@@ -2,7 +2,7 @@ Welcome to the napari-hippo wiki! This is currently under active construction, b
 
 This wiki is organised as follows:
 
-- [Installation and first steps](https://github.com/samthiele/napari-hippo/wiki#Installation and first steps) - how to install `napari-hippo`, load a test dataset and use some basic functions.
+- [Installation and first steps](https://github.com/samthiele/napari-hippo/wiki#first-steps) - how to install `napari-hippo`, load a test dataset and use some basic functions.
 - [Overview](https://github.com/samthiele/napari-hippo/wiki/Overview) - outlines what each submodule in `napari-hippo` does.
 - [Tutorial 1](https://github.com/samthiele/napari-hippo/wiki/Tutorials) - ingesting data as cubes, stacks and slices.
 - [Tutorial 2](https://github.com/samthiele/napari-hippo/wiki/Tutorials) - viewing point spectra and `caterpillar` plots.
