@@ -72,10 +72,8 @@ To save the masks, select “Save Masks” on the left side of the screen. This 
 <br>
 Important commands:
 <br>
-![Screenshot 2024-02-15 at 18 03 54](https://github.com/samthiele/napari-hippo/assets/160154727/4ba8f6db-cf98-4a5c-a0d6-1570b99e6097)
-
-
-
+<img width="1030" alt="Screenshot 2024-02-15 at 18 15 47" src="https://github.com/samthiele/napari-hippo/assets/160154727/d2cd0ea9-913c-463f-8bd8-b15c9a542955">
+<br>
 1. Delete polygon,
 2. Select and move polygon,
 3. Select polygon and edit its points placement,
