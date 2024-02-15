@@ -69,7 +69,9 @@ To save the masks, select “Save Masks” on the left side of the screen. This 
 <br>
 * Due to a bug, napari shuts down occasionally. Make sure to save the masked files along the way.
 <br>
-**Important commands:**
+<br>
+<br>
+Important commands:
 
 ![Screenshot 2024-02-15 at 18 03 54](https://github.com/samthiele/napari-hippo/assets/160154727/e3f9ef23-1b3f-456c-b421-050b7b9897d6)
 
