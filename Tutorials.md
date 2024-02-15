@@ -72,7 +72,8 @@ To save the masks, select “Save Masks” on the left side of the screen. This 
 <br>
 Important commands:
 <br>
-![Screenshot 2024-02-15 at 18 03 54](https://github.com/samthiele/napari-hippo/assets/160154727/e3f9ef23-1b3f-456c-b421-050b7b9897d6)
+![Screenshot 2024-02-15 at 18 03 54](https://github.com/samthiele/napari-hippo/assets/160154727/4ba8f6db-cf98-4a5c-a0d6-1570b99e6097)
+
 
 
 1. Delete polygon,
