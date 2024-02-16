@@ -74,6 +74,7 @@ Important commands:
 <br>
 <img width="502" alt="Screenshot 2024-02-15 at 18 16 40" src="https://github.com/samthiele/napari-hippo/assets/160154727/246d33f5-442c-43de-bfad-c56e6c5d1f2f">
 <br>
+
 1. Delete polygon,
 2. Select and move polygon,
 3. Select polygon and edit its points placement,
