@@ -27,7 +27,7 @@ The focus should be on ensuring no background is included in the mask rather tha
 The tutorial contents will go here!
 </details>
 
-# Tutorial 4: Something that is also cool - easy peasy masking
+# Tutorial 4: Quick'n'dirty masking
 
 Masking or labelling N-D hyperspectral imagery can be done with _hippo_. Generally, you should use it to generate conservative masks (i.e., it is good to miss the edges of the image, but background pixels should certainly not be included in the mask).
 
