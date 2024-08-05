@@ -63,6 +63,8 @@ The focus should be on ensuring no background is included in the mask rather tha
 <img width="1030" alt="Screenshot 2024-02-15 at 18 07 13" src="https://github.com/samthiele/napari-hippo/assets/160154727/97feaac2-4179-49f7-ab4c-28f4f59cf988">
 <br> 
 
+<br> 
+
 4. To exclude a portion of a mask, select the “Exclude” layer on the left side of the screen, use the polygon tool to draw a polygon wide enough to cover the area to delete, and select “Update” on the right side of the screen:
 <br> 
 
@@ -70,6 +72,8 @@ The focus should be on ensuring no background is included in the mask rather tha
 <br> 
 
 <img width="1032" alt="Screenshot 2024-02-15 at 18 07 37" src="https://github.com/samthiele/napari-hippo/assets/160154727/0e25ca1c-acd4-4113-99ce-71fd22cada83">
+<br> 
+
 <br> 
 
 5. To include a portion of a mask, select the “Include” layer on the left side of the screen, use the polygon tool to draw a polygon wide enough to cover the desired area, and select “Update” on the right side of the screen:
