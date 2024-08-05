@@ -18,7 +18,7 @@ The tutorial contents will go here!
 </details>
 <br> 
 
-1. Drag and drop the files with the extension ".hdr" in the napery interface.
+1. Drag and drop the files with the extension ".hdr" in the Napari interface.
 <br> 
 
 <img width="1440" alt="Screenshot 2024-08-05 at 13 28 51" src="https://github.com/user-attachments/assets/72593e57-d227-4746-911b-c48e946acd21">
@@ -26,7 +26,7 @@ The tutorial contents will go here!
 
 <br> 
 
-2. On the left side, select the points option to create the points layer:
+2. On the left side of the screen, above the just added layers, select the points option to create the points layer:
 <br> 
 
 <img width="1440" alt="Screenshot 2024-08-05 at 13 28 55" src="https://github.com/user-attachments/assets/30ccb1c1-ec6b-48b3-961c-6885a6ce894f">
@@ -34,7 +34,7 @@ The tutorial contents will go here!
 
 <br> 
 
-3.  Add points by selecting the "+" on the upper left side of the screen:
+3.  Add points by selecting "+" on the upper left side of the screen:
 <br> 
 
 <img width="1440" alt="Screenshot 2024-08-05 at 13 29 31" src="https://github.com/user-attachments/assets/8f90b2cd-3b3c-4976-aaca-cc239f20fa62">
@@ -50,7 +50,7 @@ The tutorial contents will go here!
 
 <br> 
 
-5. In "Spectral Caterpillar", select the plot you would like to visualise:
+5. On the upper left side corner of the screen, in "Spectral Caterpillar", select the range/ plot you would like to visualise:
 <br> 
 
 <img width="1440" alt="Screenshot 2024-08-05 at 13 30 22" src="https://github.com/user-attachments/assets/b1321cb7-97fb-4b4f-8474-d47e6c2b2120">
@@ -63,7 +63,7 @@ The tutorial contents will go here!
 
 <br> 
 
-6. Keep adding other plots and adjust their hight and width with "..."
+6. Keep adding other plots and adjust their hight and width by dragging the 3 small dots on the side and top of each plot:
 <br> 
 
 <img width="1440" alt="Screenshot 2024-08-05 at 13 31 24" src="https://github.com/user-attachments/assets/35178046-b6be-4375-b491-49d6ad58a825">
