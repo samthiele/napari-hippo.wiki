@@ -21,7 +21,7 @@ The tutorial contents will go here!
 1. Drag and drop the files with the extension ".hdr" in the Napari interface.
 <br> 
 
-<img width="1440" alt="Screenshot 2024-08-05 at 13 28 51" src="https://github.com/user-attachments/assets/72593e57-d227-4746-911b-c48e946acd21">
+
 <br> 
 
 <br> 
@@ -29,7 +29,7 @@ The tutorial contents will go here!
 2. On the left side of the screen, above the just added layers, select the points option to create the points layer:
 <br> 
 
-<img width="1440" alt="Screenshot 2024-08-05 at 13 28 55" src="https://github.com/user-attachments/assets/30ccb1c1-ec6b-48b3-961c-6885a6ce894f">
+
 <br> 
 
 <br> 
@@ -37,7 +37,7 @@ The tutorial contents will go here!
 3.  Add points by selecting "+" on the upper left side of the screen:
 <br> 
 
-<img width="1440" alt="Screenshot 2024-08-05 at 13 29 31" src="https://github.com/user-attachments/assets/8f90b2cd-3b3c-4976-aaca-cc239f20fa62">
+
 <br> 
 
 <br> 
@@ -45,7 +45,7 @@ The tutorial contents will go here!
 4.  Go to “Plugins” > “Hippo” > “Caterpillar”:
 <br> 
 
-<img width="1440" alt="Screenshot 2024-08-05 at 13 30 13" src="https://github.com/user-attachments/assets/8e810eed-24a6-4abe-a98c-40ef5c2c691d">
+
 <br> 
 
 <br> 
@@ -53,12 +53,12 @@ The tutorial contents will go here!
 5. On the upper left side corner of the screen, in "Spectral Caterpillar", select the range/ plot you would like to visualise:
 <br> 
 
-<img width="1440" alt="Screenshot 2024-08-05 at 13 30 22" src="https://github.com/user-attachments/assets/b1321cb7-97fb-4b4f-8474-d47e6c2b2120">
-<br> 
 
 <br> 
 
-<img width="1440" alt="Screenshot 2024-08-05 at 13 30 42" src="https://github.com/user-attachments/assets/e1fda091-b673-4523-a886-634c1d14ab35">
+<br> 
+
+
 <br> 
 
 <br> 
@@ -66,8 +66,11 @@ The tutorial contents will go here!
 6. Keep adding other plots and adjust their hight and width by dragging the 3 small dots on the side and top of each plot:
 <br> 
 
-<img width="1440" alt="Screenshot 2024-08-05 at 13 31 24" src="https://github.com/user-attachments/assets/35178046-b6be-4375-b491-49d6ad58a825">
+
 <br> 
+
+
+
 
 <br>
 
