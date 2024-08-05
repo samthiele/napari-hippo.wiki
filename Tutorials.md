@@ -40,6 +40,8 @@ The focus should be on ensuring no background is included in the mask rather tha
 <img width="988" alt="Screenshot 2024-02-15 at 17 38 57" src="https://github.com/samthiele/napari-hippo/assets/160154727/c3b4a42a-3ccd-409c-98de-bbf4d8ad0e23">
 <br>
 <br>
+</n>
+<\n>
 2. On the right side of the screen, in “Choose directory”, select the folder where your .png files are located. To ensure that all .png files in the folder are uploaded, use “**/*.png” as the filter. Make sure that the options “rbg only” and “stack” are the only ones selected. To upload the files, click “Search”:
 <br>
 <img width="1026" alt="Screenshot 2024-02-15 at 18 06 39" src="https://github.com/samthiele/napari-hippo/assets/160154727/2d8bd495-ebb9-47b5-ab68-4c564fbac505">
