@@ -71,6 +71,8 @@ The focus should be on ensuring no background is included in the mask rather tha
 <img width="1037" alt="Screenshot 2024-02-15 at 18 07 26" src="https://github.com/samthiele/napari-hippo/assets/160154727/6e551f61-4d56-4271-a277-0463c2943447">
 <br> 
 
+<br> 
+
 <img width="1032" alt="Screenshot 2024-02-15 at 18 07 37" src="https://github.com/samthiele/napari-hippo/assets/160154727/0e25ca1c-acd4-4113-99ce-71fd22cada83">
 <br> 
 
@@ -82,7 +84,11 @@ The focus should be on ensuring no background is included in the mask rather tha
 <img width="1027" alt="Screenshot 2024-02-15 at 18 07 52" src="https://github.com/samthiele/napari-hippo/assets/160154727/7af726eb-36d6-48ce-936f-4b038680f326">
 <br> 
 
+<br> 
+
 <img width="1031" alt="Screenshot 2024-02-15 at 18 08 03" src="https://github.com/samthiele/napari-hippo/assets/160154727/a7256a0b-46aa-4b42-b43e-f4ce0802c5aa">
+<br> 
+
 <br> 
 
 To save the masks, select “Save Masks” on the left side of the screen. This should update the envi files in the folder that was loaded.
