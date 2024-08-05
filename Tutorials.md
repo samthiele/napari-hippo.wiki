@@ -34,7 +34,7 @@ Masking or labelling N-D hyperspectral imagery can be done with _hippo_. General
 The focus should be on ensuring no background is included in the mask rather than covering all of each piece of the image dataset.
 
 <details>
-</n>
+<br>
 1. Go to “Plugins” > “Hippo” > “Input / Output”:
 </n>
 <img width="988" alt="Screenshot 2024-02-15 at 17 38 57" src="https://github.com/samthiele/napari-hippo/assets/160154727/c3b4a42a-3ccd-409c-98de-bbf4d8ad0e23">
