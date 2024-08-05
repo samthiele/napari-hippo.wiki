@@ -9,7 +9,7 @@ The tutorial contents will go here!
 </details>
 
 
-# Tutorial 2: Something else cool
+# Tutorial 2: Viewing point spectra and caterpillar plots.
 
 This is a short description of what is covered in this tutorial.
 
