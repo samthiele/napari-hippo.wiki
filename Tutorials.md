@@ -36,45 +36,45 @@ The focus should be on ensuring no background is included in the mask rather tha
 <details>
 <br>
 1. Go to “Plugins” > “Hippo” > “Input / Output”:
-</n>
+<br>
 <img width="988" alt="Screenshot 2024-02-15 at 17 38 57" src="https://github.com/samthiele/napari-hippo/assets/160154727/c3b4a42a-3ccd-409c-98de-bbf4d8ad0e23">
-</n>
-</n>
+<br>
+<br>
 2. On the right side of the screen, in “Choose directory”, select the folder where your .png files are located. To ensure that all .png files in the folder are uploaded, use “**/*.png” as the filter. Make sure that the options “rbg only” and “stack” are the only ones selected. To upload the files, click “Search”:
-</n>
+<br>
 <img width="1026" alt="Screenshot 2024-02-15 at 18 06 39" src="https://github.com/samthiele/napari-hippo/assets/160154727/2d8bd495-ebb9-47b5-ab68-4c564fbac505">
-</n>
+<br>
 <img width="1029" alt="Screenshot 2024-02-15 at 18 07 03" src="https://github.com/samthiele/napari-hippo/assets/160154727/71786655-4fdf-4a16-947d-25c2fe81b4cc">
-</n>
+<br>
 3. To upload all masks, use “filename” as mode and click “Load Masks”:To upload all masks, use “filename” as mode and click “Load Masks”:
-</n>
+<br>
 <img width="1030" alt="Screenshot 2024-02-15 at 18 07 13" src="https://github.com/samthiele/napari-hippo/assets/160154727/97feaac2-4179-49f7-ab4c-28f4f59cf988">
-</n>
+<br>
 4. To exclude a portion of a mask, select the “Exclude” layer on the left side of the screen, use the polygon tool to draw a polygon wide enough to cover the area to delete, and select “Update” on the right side of the screen:
-</n>
+<br>
 <img width="1037" alt="Screenshot 2024-02-15 at 18 07 26" src="https://github.com/samthiele/napari-hippo/assets/160154727/6e551f61-4d56-4271-a277-0463c2943447">
-</n>
+<br>
 <img width="1032" alt="Screenshot 2024-02-15 at 18 07 37" src="https://github.com/samthiele/napari-hippo/assets/160154727/0e25ca1c-acd4-4113-99ce-71fd22cada83">
-</n>
+<br>
 5. To include a portion of a mask, select the “Include” layer on the left side of the screen, use the polygon tool to draw a polygon wide enough to cover the desired area, and select “Update” on the right side of the screen:
-</n>
+<br>
 <img width="1027" alt="Screenshot 2024-02-15 at 18 07 52" src="https://github.com/samthiele/napari-hippo/assets/160154727/7af726eb-36d6-48ce-936f-4b038680f326">
-</n>
+<br>
 <img width="1031" alt="Screenshot 2024-02-15 at 18 08 03" src="https://github.com/samthiele/napari-hippo/assets/160154727/a7256a0b-46aa-4b42-b43e-f4ce0802c5aa">
-</n>
+<br>
 To save the masks, select “Save Masks” on the left side of the screen. This should update the envi files in the folder that was loaded.
-</n>
+<br>
 <img width="754" alt="Screenshot 2024-02-15 at 17 44 56" src="https://github.com/samthiele/napari-hippo/assets/160154727/65c0d256-2397-4658-86bd-0a8822d76894">
-</n>
-</n>
+<br>
+<br>
 * Due to a bug, napari shuts down occasionally. Make sure to save the masked files along the way.
-</n>
-</n>
+<br>
+<br>
 Important commands:
-</n>
+<br>
 <img width="502" alt="Screenshot 2024-02-15 at 18 16 40" src="https://github.com/samthiele/napari-hippo/assets/160154727/246d33f5-442c-43de-bfad-c56e6c5d1f2f">
-</n>
-</n>
+<br>
+<br>
 1. Delete polygon,
 2. Select and move polygon,
 3. Select polygon and edit its points placement,
@@ -82,8 +82,8 @@ Important commands:
 5. Create rectangular masks,
 6. Create polygon,
 7. Draw polygon.
-</n>
-</n>
+<br>
+<brr>
 To Zoom In and Out, use the mouse wheel. By holding the space bar on your keyboard while selecting and holding a point in the image, you can move the image while in zoom-in mode.
 
 </details>
