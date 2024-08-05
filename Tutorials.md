@@ -32,16 +32,22 @@ The tutorial contents will go here!
 <img width="1440" alt="Screenshot 2024-08-05 at 13 28 55" src="https://github.com/user-attachments/assets/30ccb1c1-ec6b-48b3-961c-6885a6ce894f">
 <br> 
 
-3.  Add points byselecting the "+" on the upper left side of the screen:
+<br> 
+
+3.  Add points by selecting the "+" on the upper left side of the screen:
 <br> 
 
 <img width="1440" alt="Screenshot 2024-08-05 at 13 29 31" src="https://github.com/user-attachments/assets/8f90b2cd-3b3c-4976-aaca-cc239f20fa62">
+<br> 
+
 <br> 
 
 4.  Go to “Plugins” > “Hippo” > “Caterpillar”:
 <br> 
 
 <img width="1440" alt="Screenshot 2024-08-05 at 13 30 13" src="https://github.com/user-attachments/assets/8e810eed-24a6-4abe-a98c-40ef5c2c691d">
+<br> 
+
 <br> 
 
 5. In "Spectral Caterpillar", select the plot you would like to visualise:
@@ -55,6 +61,8 @@ The tutorial contents will go here!
 <img width="1440" alt="Screenshot 2024-08-05 at 13 30 42" src="https://github.com/user-attachments/assets/e1fda091-b673-4523-a886-634c1d14ab35">
 <br> 
 
+<br> 
+
 6. Keep adding other plots and adjust their hight and width with "..."
 <br> 
 
@@ -62,7 +70,6 @@ The tutorial contents will go here!
 <br> 
 
 <br>
-
 
 # Tutorial 3: Something even more cool
 
